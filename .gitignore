@@ -1,0 +1,28 @@
+# Build output
+build/
+cmake-build*/
+
+# CMake-generated
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Windows/MSVC
+*.obj
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.dll
+*.exe
+*.sln
+*.vcxproj*
+*.vcxproj
+*.VC.db
+.vs/
+
+# IDEs
+.idea/
+.vscode/
